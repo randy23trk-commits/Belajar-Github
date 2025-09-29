@@ -1,0 +1,5 @@
+untuk belajar github haru mengetahui beberapa terminologi berikut:
+1. Repository
+2. commit
+3. Branch
+4. Merge
